@@ -1,10 +1,13 @@
 # Bandit Description
+<img width="1280" height="612" alt="image" src="https://github.com/user-attachments/assets/230e6ad6-48db-4bc2-aa73-776158ddb411" />
 
 Bandit Description is the open-source robot model for Bandit, a community-driven humanoid robotics platform.
 
 Start with a complete robot description, bring it into your preferred robotics environment or URDF editor, experiment with new capabilities, and share what you build.
 
 Whether you're developing controllers, exploring robot kinematics, designing new hardware, or building a simulation playground, Bandit is yours to extend.
+<img width="1280" height="617" alt="image" src="https://github.com/user-attachments/assets/d4a100ad-12a2-4077-a7c4-c17ba7cbcd7b" />
+
 
 ## What's Included
 
