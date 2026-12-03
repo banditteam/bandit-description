@@ -16,6 +16,8 @@ Whether you're developing controllers, exploring robot kinematics, designing new
 - **Materials and textures** — Bandit's distinctive raccoon-inspired appearance.
 - **Physical definitions** — Joint limits, collision geometry and inertial properties for simulation development.
 
+**Note:** tail control is not include 
+
 The initial Bandit model builds on the open-source RoboParty RP1 robot architecture.
 
 ## Get Started
